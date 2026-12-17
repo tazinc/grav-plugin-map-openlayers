@@ -206,7 +206,7 @@ importers:
         version: 7.2.1(@babel/core@8.1.5)(rollup@4.70.2)(supports-color@5.5.0)
       '@rollup/plugin-commonjs':
         specifier: ^29.1.1
-        version: 29.1.1(rollup@4.70.2)
+        version: 29.1.2(rollup@4.70.2)
       '@rollup/plugin-inject':
         specifier: ^5.1.0
         version: 5.1.0(rollup@4.70.2)
@@ -975,8 +975,8 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/plugin-commonjs@29.1.1':
-    resolution: {integrity: sha512-zOyn4U4D2oSZWZPb270yO1JIReLaPm7xeNMpYYnZc+agLWr9ENDz+zfnj3z9BeG2P/eKE2ydUTsEuGpzw3k77Q==}
+  '@rollup/plugin-commonjs@29.1.2':
+    resolution: {integrity: sha512-O2DAV5xoOIL2hufphHYOF0rvp08TE3EJ0sxSlBBU1Phmz1t6i6yMVkGEKrH3Yni/6Yu7T/qBkcmD0MWhVb2Kbg==}
     engines: {node: '>=16.0.0 || 14 >= 14.17'}
     peerDependencies:
       rollup: ^2.68.0||^3.0.0||^4.0.0||^5.0.0
@@ -3638,7 +3638,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@rollup/plugin-commonjs@29.1.1(rollup@4.70.2)':
+  '@rollup/plugin-commonjs@29.1.2(rollup@4.70.2)':
     dependencies:
       '@rollup/pluginutils': 5.6.1(rollup@4.70.2)
       commondir: 1.0.1
@@ -3776,11 +3776,11 @@ snapshots:
   '@types/eslint-scope@3.7.7':
     dependencies:
       '@types/eslint': 9.6.1
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
 
   '@types/eslint@9.6.1':
     dependencies:
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
 
   '@types/estree@1.0.10': {}
@@ -4478,7 +4478,7 @@ snapshots:
 
   is-reference@1.2.1:
     dependencies:
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
 
   isarray@1.0.0: {}
 
@@ -5339,13 +5339,13 @@ snapshots:
   webpack@5.93.0:
     dependencies:
       '@types/eslint-scope': 3.7.7
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
       acorn: 8.18.0
       acorn-import-attributes: 1.9.5(acorn@8.18.0)
-      browserslist: 4.29.5
+      browserslist: 4.29.6
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.21.0
       es-module-lexer: 1.7.0
